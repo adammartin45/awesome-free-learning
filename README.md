@@ -2,33 +2,20 @@
 
 > A curated list of **free** professional- and scholastic-grade courses, lecture series, open textbooks, and reference sites — all of it watchable, readable, or downloadable at no cost.
 
-The bar for this list: it has to be **free to access**, and it has to be **serious**. Trade-school and university curricula, government and research-institute publications, professional association material, and technical video instruction from working practitioners. No listicles, no content farms, no "10 hacks" videos.
+The bar for this list: it has to be **free to access**, and it has to be **serious**. Trade-school and university curricula, government and research-institute publications, professional association material, and technical instruction from working practitioners. No listicles, no content farms, no "10 hacks" videos.
+
+Sections are collapsible — click a heading to open it.
 
 ## Contents
 
-- [Legend](#legend)
-- [Baking](#baking)
-  - [Baking School Curriculum (Open Textbooks)](#baking-school-curriculum-open-textbooks)
-  - [Baking Science](#baking-science)
-  - [Structured Courses](#structured-courses)
-  - [Bread & Fermentation](#bread--fermentation)
-  - [Pastry, Cake & Chocolate](#pastry-cake--chocolate)
-  - [Formula, Math & Production](#formula-math--production)
-  - [Food Safety & Sanitation](#food-safety--sanitation)
-  - [Trade Bodies & Technical Libraries](#trade-bodies--technical-libraries)
-  - [Video Instruction](#video-instruction)
-- [Law Enforcement](#law-enforcement)
-  - [Open Textbooks](#open-textbooks)
-  - [Free Training & Certificates](#free-training--certificates)
-  - [Criminal Investigation & Forensics](#criminal-investigation--forensics)
-  - [Law, Courts & Constitutional Reference](#law-courts--constitutional-reference)
-  - [Research, Data & Evidence Reviews](#research-data--evidence-reviews)
-  - [Professional Associations & Standards](#professional-associations--standards)
-  - [Policy & Oversight Context](#policy--oversight-context)
-- [Crafting](#crafting)
-- [General Open Archives](#general-open-archives)
-- [Contributing](#contributing)
-- [License](#license)
+| Section | Covers | Entries |
+| :------ | :----- | ------: |
+| [Baking](#baking) | 9 sections — open textbooks, baking science, bread, pastry, formula math, food safety, video | 52 |
+| [Law Enforcement](#law-enforcement) | 7 sections — open textbooks, free training, investigation & forensics, legal reference, research & data | 49 |
+| [Crafting](#crafting) | 38 topics in 8 groups — channels and reference links | 1466 |
+| [General Open Archives](#general-open-archives) | Cross-cutting public-domain libraries | 6 |
+
+[Legend](#legend) · [Contributing](#contributing) · [License](#license)
 
 ## Legend
 
@@ -47,124 +34,140 @@ The bar for this list: it has to be **free to access**, and it has to be **serio
 
 ## Baking
 
-### Baking School Curriculum (Open Textbooks)
+<details open>
+<summary><i>9 sections · 52 entries — click to collapse</i></summary>
+
+<details>
+<summary><h3>Baking School Curriculum (Open Textbooks)</h3></summary>
 
 The BCcampus *Culinary Arts* series is the closest thing on the open web to a baking-and-pastry trade program syllabus. It was written by the BC Cook Articulation Committee to support apprentices in British Columbia's food service industry, and it is CC-licensed and fully downloadable.
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://opentextbc.ca/ingredients/" target="_blank" rel="noopener noreferrer">Understanding Ingredients for the Canadian Baker</a> | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://opentextbc.ca/modernpastryandplateddesserts/" target="_blank" rel="noopener noreferrer">Modern Pastry and Plated Dessert Techniques</a> | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://opentextbc.ca/foodsafety/" target="_blank" rel="noopener noreferrer">Food Safety, Sanitation, and Personal Hygiene</a> | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://opentextbc.ca/basickitchenandfoodservicemanagement/" target="_blank" rel="noopener noreferrer">Basic Kitchen and Food Service Management</a> | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://opentextbc.ca/workinginfoodserviceindustry/" target="_blank" rel="noopener noreferrer">Working in the Food Service Industry</a> | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://collection.bccampus.ca/" target="_blank" rel="noopener noreferrer">BC Open Textbook Collection</a> | BCcampus | — | 📘 🌐 | Free — browse the full catalogue |
+| [Understanding Ingredients for the Canadian Baker](https://opentextbc.ca/ingredients/) | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
+| [Modern Pastry and Plated Dessert Techniques](https://opentextbc.ca/modernpastryandplateddesserts/) | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
+| [Food Safety, Sanitation, and Personal Hygiene](https://opentextbc.ca/foodsafety/) | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
+| [Basic Kitchen and Food Service Management](https://opentextbc.ca/basickitchenandfoodservicemanagement/) | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
+| [Working in the Food Service Industry](https://opentextbc.ca/workinginfoodserviceindustry/) | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
+| [BC Open Textbook Collection](https://collection.bccampus.ca/) | BCcampus | — | 📘 🌐 | Free — browse the full catalogue |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Baking Science
+<details>
+<summary><h3>Baking Science</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.bakerpedia.com/" target="_blank" rel="noopener noreferrer">BAKERpedia</a> | BAKERpedia | All | 🌐 | Free — industrial baking science encyclopedia (ingredients, processes, troubleshooting) |
-| <a href="https://sciencecooking.seas.harvard.edu/" target="_blank" rel="noopener noreferrer">Science &amp; Cooking Public Lecture Series</a> | Harvard SEAS | Intermediate | 📺 | Free — a faculty science lecture paired with a working chef, recorded each year |
-| <a href="https://www.exploratorium.edu/food" target="_blank" rel="noopener noreferrer">Science of Food</a> | Exploratorium | Foundational | 🌐 📺 | Free |
-| <a href="https://foodcrumbles.com/" target="_blank" rel="noopener noreferrer">FoodCrumbles</a> | Food scientist-authored | Intermediate | 🌐 | Free — food science explainers with the chemistry kept in |
-| <a href="https://www.theculinarypro.com/" target="_blank" rel="noopener noreferrer">The Culinary Pro</a> | Industry authors | Professional | 🌐 | Free — professional kitchen and bakeshop reference |
-| <a href="https://www.cerealsgrains.org/" target="_blank" rel="noopener noreferrer">Cereals &amp; Grains Association</a> | AACC International | Professional | 🌐 | Free abstracts and technical resources |
-| <a href="https://www.wheatfoods.org/" target="_blank" rel="noopener noreferrer">Wheat Foods Council</a> | WFC | All | 🌐 ⬇️ | Free — flour and grain technical sheets |
+| [BAKERpedia](https://www.bakerpedia.com/) | BAKERpedia | All | 🌐 | Free — industrial baking science encyclopedia (ingredients, processes, troubleshooting) |
+| [Science & Cooking Public Lecture Series](https://sciencecooking.seas.harvard.edu/) | Harvard SEAS | Intermediate | 📺 | Free — a faculty science lecture paired with a working chef, recorded each year |
+| [Science of Food](https://www.exploratorium.edu/food) | Exploratorium | Foundational | 🌐 📺 | Free |
+| [FoodCrumbles](https://foodcrumbles.com/) | Food scientist-authored | Intermediate | 🌐 | Free — food science explainers with the chemistry kept in |
+| [The Culinary Pro](https://www.theculinarypro.com/) | Industry authors | Professional | 🌐 | Free — professional kitchen and bakeshop reference |
+| [Cereals & Grains Association](https://www.cerealsgrains.org/) | AACC International | Professional | 🌐 | Free abstracts and technical resources |
+| [Wheat Foods Council](https://www.wheatfoods.org/) | WFC | All | 🌐 ⬇️ | Free — flour and grain technical sheets |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Structured Courses
+<details>
+<summary><h3>Structured Courses</h3></summary>
 
 | Course | Provider | Level | Format | Access |
 | :----- | :------- | :---- | :----: | :----- |
-| <a href="https://www.edx.org/learn/food-science/harvard-university-science-cooking-from-haute-cuisine-to-soft-matter-science-chemistry" target="_blank" rel="noopener noreferrer">Science &amp; Cooking: From Haute Cuisine to Soft Matter Science</a> | Harvard University (edX) | Intermediate | 🎓 📺 🏆 | Free to audit; paid certificate |
-| <a href="https://www.kingarthurbaking.com/learn" target="_blank" rel="noopener noreferrer">King Arthur Baking — Learn</a> | King Arthur Baking | All | 🎓 📺 🌐 | Free |
-| <a href="https://www.kingarthurbaking.com/learn/guides" target="_blank" rel="noopener noreferrer">King Arthur Baking — Guides</a> | King Arthur Baking | All | 🌐 | Free — technique guides organised by category |
-| <a href="https://www.kingarthurbaking.com/pro" target="_blank" rel="noopener noreferrer">King Arthur Baking — For Professionals</a> | King Arthur Baking | Professional | 🌐 | Free — commercial-scale formulas and technical help |
-| <a href="https://alison.com/course/basics-of-baking" target="_blank" rel="noopener noreferrer">Basics of Baking</a> | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
-| <a href="https://alison.com/course/how-to-make-bread" target="_blank" rel="noopener noreferrer">How to Make Bread</a> | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
-| <a href="https://alison.com/course/baking-and-desserts-for-beginners" target="_blank" rel="noopener noreferrer">Baking and Desserts for Beginners</a> | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
-| <a href="https://alison.com/course/the-essential-beginner-s-pastry-baking-course" target="_blank" rel="noopener noreferrer">The Essential Beginner's Pastry Baking Course</a> | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
-| <a href="https://alison.com/tag/baking" target="_blank" rel="noopener noreferrer">All Alison baking courses</a> | Alison | All | 🎓 🏆 🔑 | Free courses; paid certificates |
-| <a href="https://alison.com/tag/pastry" target="_blank" rel="noopener noreferrer">All Alison pastry courses</a> | Alison | All | 🎓 🏆 🔑 | Free courses; paid certificates |
+| [Science & Cooking: From Haute Cuisine to Soft Matter Science](https://www.edx.org/learn/food-science/harvard-university-science-cooking-from-haute-cuisine-to-soft-matter-science-chemistry) | Harvard University (edX) | Intermediate | 🎓 📺 🏆 | Free to audit; paid certificate |
+| [King Arthur Baking — Learn](https://www.kingarthurbaking.com/learn) | King Arthur Baking | All | 🎓 📺 🌐 | Free |
+| [King Arthur Baking — Guides](https://www.kingarthurbaking.com/learn/guides) | King Arthur Baking | All | 🌐 | Free — technique guides organised by category |
+| [King Arthur Baking — For Professionals](https://www.kingarthurbaking.com/pro) | King Arthur Baking | Professional | 🌐 | Free — commercial-scale formulas and technical help |
+| [Basics of Baking](https://alison.com/course/basics-of-baking) | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
+| [How to Make Bread](https://alison.com/course/how-to-make-bread) | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
+| [Baking and Desserts for Beginners](https://alison.com/course/baking-and-desserts-for-beginners) | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
+| [The Essential Beginner's Pastry Baking Course](https://alison.com/course/the-essential-beginner-s-pastry-baking-course) | Alison | Beginner | 🎓 🏆 🔑 | Free course; paid certificate |
+| [All Alison baking courses](https://alison.com/tag/baking) | Alison | All | 🎓 🏆 🔑 | Free courses; paid certificates |
+| [All Alison pastry courses](https://alison.com/tag/pastry) | Alison | All | 🎓 🏆 🔑 | Free courses; paid certificates |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Bread & Fermentation
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.the-bread-code.io/" target="_blank" rel="noopener noreferrer">The Bread Code</a> | Hendrik Kleinwächter | Intermediate | 🌐 📺 ⬇️ | Free — open, experiment-driven sourdough science |
-| <a href="https://thesourdoughjourney.com/" target="_blank" rel="noopener noreferrer">The Sourdough Journey</a> | Tom Cucuzza | Intermediate | 🌐 ⬇️ | Free — bulk fermentation guides, worksheets, troubleshooting charts |
-| <a href="https://www.weekendbakery.com/" target="_blank" rel="noopener noreferrer">Weekend Bakery</a> | Weekend Bakery | Intermediate | 🌐 | Free — formulas, technique, dough calculators |
-| <a href="https://www.thefreshloaf.com/" target="_blank" rel="noopener noreferrer">The Fresh Loaf</a> | Community | All | 🌐 | Free — long-running artisan bread forum and lesson archive |
-| <a href="https://www.sourdough.co.uk/" target="_blank" rel="noopener noreferrer">Sourdough.co.uk</a> | The Sourdough School network | All | 🌐 | Free articles and community |
-| <a href="https://www.bbga.org/" target="_blank" rel="noopener noreferrer">Bread Bakers Guild of America</a> | BBGA | Professional | 🌐 | Free public resources; guild membership for the rest |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
-
-### Pastry, Cake & Chocolate
+<details>
+<summary><h3>Bread & Fermentation</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://opentextbc.ca/modernpastryandplateddesserts/" target="_blank" rel="noopener noreferrer">Modern Pastry and Plated Dessert Techniques</a> | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://www.callebaut.com/en-US" target="_blank" rel="noopener noreferrer">Callebaut — chocolate technique &amp; Chocolate Academy resources</a> | Barry Callebaut | Professional | 🌐 📺 | Free — tempering, ganache ratios, couverture technique |
-| <a href="https://www.puratos.com/" target="_blank" rel="noopener noreferrer">Puratos</a> | Puratos | Professional | 🌐 | Free technical and ingredient documentation |
-| <a href="https://www.escoffier.edu/blog/" target="_blank" rel="noopener noreferrer">Escoffier School Blog</a> | Auguste Escoffier School of Culinary Arts | All | 🌐 | Free — technique and career articles from a culinary school |
+| [The Bread Code](https://www.the-bread-code.io/) | Hendrik Kleinwächter | Intermediate | 🌐 📺 ⬇️ | Free — open, experiment-driven sourdough science |
+| [The Sourdough Journey](https://thesourdoughjourney.com/) | Tom Cucuzza | Intermediate | 🌐 ⬇️ | Free — bulk fermentation guides, worksheets, troubleshooting charts |
+| [Weekend Bakery](https://www.weekendbakery.com/) | Weekend Bakery | Intermediate | 🌐 | Free — formulas, technique, dough calculators |
+| [The Fresh Loaf](https://www.thefreshloaf.com/) | Community | All | 🌐 | Free — long-running artisan bread forum and lesson archive |
+| [Sourdough.co.uk](https://www.sourdough.co.uk/) | The Sourdough School network | All | 🌐 | Free articles and community |
+| [Bread Bakers Guild of America](https://www.bbga.org/) | BBGA | Professional | 🌐 | Free public resources; guild membership for the rest |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Formula, Math & Production
+<details>
+<summary><h3>Pastry, Cake & Chocolate</h3></summary>
+
+| Resource | Provider | Level | Format | Access |
+| :------- | :------- | :---- | :----: | :----- |
+| [Modern Pastry and Plated Dessert Techniques](https://opentextbc.ca/modernpastryandplateddesserts/) | BCcampus | Intermediate | 📘 ⬇️ | Free (CC BY) |
+| [Callebaut — chocolate technique & Chocolate Academy resources](https://www.callebaut.com/en-US) | Barry Callebaut | Professional | 🌐 📺 | Free — tempering, ganache ratios, couverture technique |
+| [Puratos](https://www.puratos.com/) | Puratos | Professional | 🌐 | Free technical and ingredient documentation |
+| [Escoffier School Blog](https://www.escoffier.edu/blog/) | Auguste Escoffier School of Culinary Arts | All | 🌐 | Free — technique and career articles from a culinary school |
+
+</details>
+
+<details>
+<summary><h3>Formula, Math & Production</h3></summary>
 
 Baker's percentage, scaling, costing, and yield — the part of baking school most often skipped and most needed.
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.busbysbakery.com/bakers-percentages-bakers-formula/" target="_blank" rel="noopener noreferrer">Baker's Percentages &amp; Baker's Formula</a> | Busby's Bakery | Intermediate | 🌐 | Free |
-| <a href="https://opentextbc.ca/basickitchenandfoodservicemanagement/" target="_blank" rel="noopener noreferrer">Basic Kitchen and Food Service Management</a> | BCcampus | Professional | 📘 ⬇️ | Free (CC BY) — costing, yield, purchasing |
+| [Baker's Percentages & Baker's Formula](https://www.busbysbakery.com/bakers-percentages-bakers-formula/) | Busby's Bakery | Intermediate | 🌐 | Free |
+| [Basic Kitchen and Food Service Management](https://opentextbc.ca/basickitchenandfoodservicemanagement/) | BCcampus | Professional | 📘 ⬇️ | Free (CC BY) — costing, yield, purchasing |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Food Safety & Sanitation
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| <a href="https://opentextbc.ca/foodsafety/" target="_blank" rel="noopener noreferrer">Food Safety, Sanitation, and Personal Hygiene</a> | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://www.fda.gov/food/fda-food-code/food-code-2026" target="_blank" rel="noopener noreferrer">FDA Food Code (2026)</a> | U.S. FDA | Professional | 📘 ⬇️ | Free — the model code most U.S. health departments adopt |
-| <a href="https://www.fsis.usda.gov/food-safety" target="_blank" rel="noopener noreferrer">USDA FSIS — Food Safety</a> | USDA | All | 🌐 ⬇️ | Free |
-| <a href="https://www.foodsafety.gov/" target="_blank" rel="noopener noreferrer">FoodSafety.gov</a> | U.S. Government | Foundational | 🌐 | Free |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
-
-### Trade Bodies & Technical Libraries
+<details>
+<summary><h3>Food Safety & Sanitation</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.bakerpedia.com/" target="_blank" rel="noopener noreferrer">BAKERpedia</a> | BAKERpedia | Professional | 🌐 | Free |
-| <a href="https://www.cerealsgrains.org/" target="_blank" rel="noopener noreferrer">Cereals &amp; Grains Association</a> | AACC International | Professional | 🌐 | Free abstracts |
-| <a href="https://www.bbga.org/" target="_blank" rel="noopener noreferrer">Bread Bakers Guild of America</a> | BBGA | Professional | 🌐 | Partly free |
-| <a href="https://www.wheatfoods.org/" target="_blank" rel="noopener noreferrer">Wheat Foods Council</a> | WFC | Professional | 🌐 ⬇️ | Free |
+| [Food Safety, Sanitation, and Personal Hygiene](https://opentextbc.ca/foodsafety/) | BCcampus | Foundational | 📘 ⬇️ | Free (CC BY) |
+| [FDA Food Code (2026)](https://www.fda.gov/food/fda-food-code/food-code-2026) | U.S. FDA | Professional | 📘 ⬇️ | Free — the model code most U.S. health departments adopt |
+| [USDA FSIS — Food Safety](https://www.fsis.usda.gov/food-safety) | USDA | All | 🌐 ⬇️ | Free |
+| [FoodSafety.gov](https://www.foodsafety.gov/) | U.S. Government | Foundational | 🌐 | Free |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Video Instruction
+<details>
+<summary><h3>Trade Bodies & Technical Libraries</h3></summary>
+
+| Resource | Provider | Level | Format | Access |
+| :------- | :------- | :---- | :----: | :----- |
+| [BAKERpedia](https://www.bakerpedia.com/) | BAKERpedia | Professional | 🌐 | Free |
+| [Cereals & Grains Association](https://www.cerealsgrains.org/) | AACC International | Professional | 🌐 | Free abstracts |
+| [Bread Bakers Guild of America](https://www.bbga.org/) | BBGA | Professional | 🌐 | Partly free |
+| [Wheat Foods Council](https://www.wheatfoods.org/) | WFC | Professional | 🌐 ⬇️ | Free |
+
+</details>
+
+<details>
+<summary><h3>Video Instruction</h3></summary>
 
 | Channel / Series | Host | Focus | Format | Access |
 | :--------------- | :--- | :---- | :----: | :----- |
-| <a href="https://www.youtube.com/@ChainBaker" target="_blank" rel="noopener noreferrer">ChainBaker</a> | Charlie | Bread science, controlled experiments, "Baking Fundamentals" series | 📺 | Free |
-| <a href="https://www.youtube.com/@BakewithJack" target="_blank" rel="noopener noreferrer">Bake with Jack</a> | Jack Sturgess | Hand-skill bread technique and troubleshooting | 📺 | Free |
-| <a href="https://www.youtube.com/@Foodgeek" target="_blank" rel="noopener noreferrer">Foodgeek</a> | Sune Trudslev | Sourdough, side-by-side method tests | 📺 | Free |
-| <a href="https://www.youtube.com/@KingArthurBakingCompany" target="_blank" rel="noopener noreferrer">King Arthur Baking Company</a> | King Arthur | Full-range baking instruction | 📺 | Free |
-| <a href="https://www.youtube.com/@CupcakeJemma" target="_blank" rel="noopener noreferrer">Cupcake Jemma</a> | Jemma Wilson | Cake, buttercream, bakery-scale decorating | 📺 | Free |
-| <a href="https://www.youtube.com/@CSaffitz" target="_blank" rel="noopener noreferrer">Claire Saffitz x Dessert Person</a> | Claire Saffitz | Pastry and dessert, professionally trained | 📺 | Free |
-| <a href="https://www.youtube.com/@BrunoAlbouze" target="_blank" rel="noopener noreferrer">Bruno Albouze</a> | Bruno Albouze | Classical French pastry technique | 📺 | Free |
-| <a href="https://www.youtube.com/@SeriousEats" target="_blank" rel="noopener noreferrer">Serious Eats</a> | Serious Eats | Tested-recipe food science | 📺 | Free |
-| <a href="https://www.youtube.com/@JoshuaWeissman" target="_blank" rel="noopener noreferrer">Joshua Weissman</a> | Joshua Weissman | Technique-forward baking and cooking | 📺 | Free |
+| [ChainBaker](https://www.youtube.com/@ChainBaker) | Charlie | Bread science, controlled experiments, "Baking Fundamentals" series | 📺 | Free |
+| [Bake with Jack](https://www.youtube.com/@BakewithJack) | Jack Sturgess | Hand-skill bread technique and troubleshooting | 📺 | Free |
+| [Foodgeek](https://www.youtube.com/@Foodgeek) | Sune Trudslev | Sourdough, side-by-side method tests | 📺 | Free |
+| [King Arthur Baking Company](https://www.youtube.com/@KingArthurBakingCompany) | King Arthur | Full-range baking instruction | 📺 | Free |
+| [Cupcake Jemma](https://www.youtube.com/@CupcakeJemma) | Jemma Wilson | Cake, buttercream, bakery-scale decorating | 📺 | Free |
+| [Claire Saffitz x Dessert Person](https://www.youtube.com/@CSaffitz) | Claire Saffitz | Pastry and dessert, professionally trained | 📺 | Free |
+| [Bruno Albouze](https://www.youtube.com/@BrunoAlbouze) | Bruno Albouze | Classical French pastry technique | 📺 | Free |
+| [Serious Eats](https://www.youtube.com/@SeriousEats) | Serious Eats | Tested-recipe food science | 📺 | Free |
+| [Joshua Weissman](https://www.youtube.com/@JoshuaWeissman) | Joshua Weissman | Technique-forward baking and cooking | 📺 | Free |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+---
+
+</details>
+
+</details>
 
 ---
 
@@ -172,154 +175,142 @@ Baker's percentage, scaling, costing, and yield — the part of baking school mo
 
 > **Note on scope.** This section favours primary sources: government research bodies, open textbooks used in college criminal-justice programs, and federally funded training. Some federal portals are restricted to credentialed sworn officers — those are marked 👮.
 
-### Open Textbooks
+<details open>
+<summary><i>7 sections · 49 entries — click to collapse</i></summary>
+
+<details>
+<summary><h3>Open Textbooks</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://openoregon.pressbooks.pub/ccj230/" target="_blank" rel="noopener noreferrer">Introduction to the American Criminal Justice System</a> | Open Oregon / Southern Oregon University | Foundational | 📘 ⬇️ | Free (CC BY-NC-SA) |
-| <a href="https://pressbooks.bccampus.ca/criminalinvestigation/" target="_blank" rel="noopener noreferrer">Introduction to Criminal Investigation: Processes, Practices and Thinking</a> | BCcampus / JIBC | Intermediate | 📘 ⬇️ | Free (CC BY-NC) |
-| <a href="https://opentextbc.ca/ethicsinlawenforcement/" target="_blank" rel="noopener noreferrer">Ethics in Law Enforcement</a> | BCcampus / JIBC | Foundational | 📘 ⬇️ | Free (CC BY) |
-| <a href="https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminal-justice-operations-obstacles-and-outcomes" target="_blank" rel="noopener noreferrer">Introduction to Criminal Justice: Operations, Obstacles, and Outcomes</a> | Open Textbook Library | Foundational | 📘 ⬇️ | Free |
-| <a href="https://open.umn.edu/opentextbooks/textbooks/research-methods-for-criminal-justice-students" target="_blank" rel="noopener noreferrer">Research Methods for Criminal Justice Students</a> | Open Textbook Library | Intermediate | 📘 ⬇️ | Free |
-| <a href="https://open.umn.edu/opentextbooks/subjects/criminal-law" target="_blank" rel="noopener noreferrer">Criminal Law open textbooks (collection)</a> | Open Textbook Library | All | 📘 ⬇️ | Free |
+| [Introduction to the American Criminal Justice System](https://openoregon.pressbooks.pub/ccj230/) | Open Oregon / Southern Oregon University | Foundational | 📘 ⬇️ | Free (CC BY-NC-SA) |
+| [Introduction to Criminal Investigation: Processes, Practices and Thinking](https://pressbooks.bccampus.ca/criminalinvestigation/) | BCcampus / JIBC | Intermediate | 📘 ⬇️ | Free (CC BY-NC) |
+| [Ethics in Law Enforcement](https://opentextbc.ca/ethicsinlawenforcement/) | BCcampus / JIBC | Foundational | 📘 ⬇️ | Free (CC BY) |
+| [Introduction to Criminal Justice: Operations, Obstacles, and Outcomes](https://open.umn.edu/opentextbooks/textbooks/introduction-to-criminal-justice-operations-obstacles-and-outcomes) | Open Textbook Library | Foundational | 📘 ⬇️ | Free |
+| [Research Methods for Criminal Justice Students](https://open.umn.edu/opentextbooks/textbooks/research-methods-for-criminal-justice-students) | Open Textbook Library | Intermediate | 📘 ⬇️ | Free |
+| [Criminal Law open textbooks (collection)](https://open.umn.edu/opentextbooks/subjects/criminal-law) | Open Textbook Library | All | 📘 ⬇️ | Free |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Free Training & Certificates
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| <a href="https://training.fema.gov/is/" target="_blank" rel="noopener noreferrer">FEMA Emergency Management Institute — Independent Study</a> | FEMA | All | 🎓 🏆 🔑 | **Free course and free certificate** — ICS, NIMS, incident command, active-threat |
-| <a href="https://copstrainingportal.org/" target="_blank" rel="noopener noreferrer">COPS Training Portal</a> | DOJ COPS Office | Professional | 🎓 🏆 🔑 | Free eLearning on community policing and emerging public-safety topics |
-| <a href="https://cops.usdoj.gov/" target="_blank" rel="noopener noreferrer">COPS Office — publications &amp; resources</a> | DOJ COPS Office | Professional | 🌐 ⬇️ | Free |
-| <a href="https://ncjtc.fvtc.edu/" target="_blank" rel="noopener noreferrer">National Criminal Justice Training Center</a> | Fox Valley Technical College | Professional | 🎓 🔑 | Free — federally funded online and in-person training |
-| <a href="https://learn.nicic.gov/" target="_blank" rel="noopener noreferrer">NIC Learn Center</a> | National Institute of Corrections | Professional | 🎓 🏆 🔑 | Free — 150+ self-paced corrections e-courses |
-| <a href="https://le.fbi.gov/training" target="_blank" rel="noopener noreferrer">FBI Law Enforcement Training</a> | FBI | Professional | 🎓 | Free; much of it 👮 |
-| <a href="https://www.valorforblue.org/" target="_blank" rel="noopener noreferrer">VALOR Initiative (VALOR for Blue)</a> | DOJ BJA | Professional | 🎓 📺 | Free officer safety and wellness training; some modules 👮 |
-| <a href="https://www.fletc.gov/" target="_blank" rel="noopener noreferrer">Federal Law Enforcement Training Centers</a> | DHS FLETC | Professional | 🌐 🎓 | Free public resources; training 👮 |
-| <a href="https://www.iadlest.org/" target="_blank" rel="noopener noreferrer">IADLEST</a> | IADLEST | Professional | 🌐 | Free training standards and model policy; National Certification Program |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
-
-### Criminal Investigation & Forensics
+<details>
+<summary><h3>Free Training & Certificates</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://pressbooks.bccampus.ca/criminalinvestigation/" target="_blank" rel="noopener noreferrer">Introduction to Criminal Investigation</a> | BCcampus / JIBC | Intermediate | 📘 ⬇️ | Free (CC BY-NC) |
-| <a href="https://www.forensicsciencesimplified.org/" target="_blank" rel="noopener noreferrer">Forensic Science Simplified</a> | NFSTC (NIJ-funded) | Foundational | 🌐 ⬇️ | Free — the "A Simplified Guide to…" series, one per discipline |
-| <a href="https://www.nist.gov/forensic-science" target="_blank" rel="noopener noreferrer">NIST Forensic Science</a> | NIST | Professional | 🌐 ⬇️ | Free |
-| <a href="https://www.nist.gov/osac" target="_blank" rel="noopener noreferrer">NIST OSAC — Organization of Scientific Area Committees</a> | NIST | Professional | 🌐 ⬇️ | Free — forensic discipline standards registry |
-| <a href="https://www.coursera.org/learn/forensic-science" target="_blank" rel="noopener noreferrer">Introduction to Forensic Science</a> | Nanyang Technological University (Coursera) | Foundational | 🎓 📺 🏆 | Free to audit; paid certificate |
-| <a href="https://www.futurelearn.com/courses/forensic-science" target="_blank" rel="noopener noreferrer">Forensic Science</a> | FutureLearn | Foundational | 🎓 📺 | Free access window; paid upgrade |
+| [FEMA Emergency Management Institute — Independent Study](https://training.fema.gov/is/) | FEMA | All | 🎓 🏆 🔑 | **Free course and free certificate** — ICS, NIMS, incident command, active-threat |
+| [COPS Training Portal](https://copstrainingportal.org/) | DOJ COPS Office | Professional | 🎓 🏆 🔑 | Free eLearning on community policing and emerging public-safety topics |
+| [COPS Office — publications & resources](https://cops.usdoj.gov/) | DOJ COPS Office | Professional | 🌐 ⬇️ | Free |
+| [National Criminal Justice Training Center](https://ncjtc.fvtc.edu/) | Fox Valley Technical College | Professional | 🎓 🔑 | Free — federally funded online and in-person training |
+| [NIC Learn Center](https://learn.nicic.gov/) | National Institute of Corrections | Professional | 🎓 🏆 🔑 | Free — 150+ self-paced corrections e-courses |
+| [FBI Law Enforcement Training](https://le.fbi.gov/training) | FBI | Professional | 🎓 | Free; much of it 👮 |
+| [VALOR Initiative (VALOR for Blue)](https://www.valorforblue.org/) | DOJ BJA | Professional | 🎓 📺 | Free officer safety and wellness training; some modules 👮 |
+| [Federal Law Enforcement Training Centers](https://www.fletc.gov/) | DHS FLETC | Professional | 🌐 🎓 | Free public resources; training 👮 |
+| [IADLEST](https://www.iadlest.org/) | IADLEST | Professional | 🌐 | Free training standards and model policy; National Certification Program |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Law, Courts & Constitutional Reference
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.law.cornell.edu/wex" target="_blank" rel="noopener noreferrer">Wex Legal Dictionary &amp; Encyclopedia</a> | Cornell Legal Information Institute | All | 🌐 | Free |
-| <a href="https://www.oyez.org/" target="_blank" rel="noopener noreferrer">Oyez</a> | Cornell LII / Justia / Chicago-Kent | All | 🌐 📺 | Free — Supreme Court audio, transcripts, case summaries |
-| <a href="https://www.courtlistener.com/" target="_blank" rel="noopener noreferrer">CourtListener</a> | Free Law Project | All | 🌐 ⬇️ | Free — opinions, dockets, bulk data |
-| <a href="https://www.justia.com/" target="_blank" rel="noopener noreferrer">Justia</a> | Justia | All | 🌐 | Free |
-| <a href="https://pll.harvard.edu/course/justice" target="_blank" rel="noopener noreferrer">Justice</a> | Harvard University | Intermediate | 🎓 📺 🏆 | Free to audit; paid certificate |
-| <a href="https://www.khanacademy.org/humanities/us-government-and-civics" target="_blank" rel="noopener noreferrer">US Government and Civics</a> | Khan Academy | Foundational | 🎓 📺 | Free |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
-
-### Research, Data & Evidence Reviews
+<details>
+<summary><h3>Criminal Investigation & Forensics</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://nij.ojp.gov/" target="_blank" rel="noopener noreferrer">National Institute of Justice</a> | DOJ NIJ | Professional | 🌐 ⬇️ | Free — the research arm of the Department of Justice |
-| <a href="https://nij.ojp.gov/topics/law-enforcement" target="_blank" rel="noopener noreferrer">NIJ — Law Enforcement topic hub</a> | DOJ NIJ | Professional | 🌐 ⬇️ | Free |
-| <a href="https://bjs.ojp.gov/" target="_blank" rel="noopener noreferrer">Bureau of Justice Statistics</a> | DOJ BJS | Professional | 🌐 ⬇️ | Free — the official U.S. criminal justice statistics |
-| <a href="https://cde.ucr.cjis.gov/" target="_blank" rel="noopener noreferrer">FBI Crime Data Explorer</a> | FBI UCR | All | 🌐 ⬇️ | Free — national crime and LEOKA data |
-| <a href="https://www.ojp.gov/ncjrs/virtual-library" target="_blank" rel="noopener noreferrer">NCJRS Virtual Library</a> | DOJ OJP | Professional | 📘 ⬇️ | Free — roughly 200,000 criminal justice documents |
-| <a href="https://www.ojp.gov/library" target="_blank" rel="noopener noreferrer">OJP Library</a> | DOJ OJP | Professional | 📘 ⬇️ | Free |
-| <a href="https://crimesolutions.ojp.gov/" target="_blank" rel="noopener noreferrer">CrimeSolutions</a> | DOJ OJP | Professional | 🌐 | Free — rated "what works" reviews of programs and practices |
-| <a href="https://bja.ojp.gov/" target="_blank" rel="noopener noreferrer">Bureau of Justice Assistance</a> | DOJ BJA | Professional | 🌐 ⬇️ | Free |
-| <a href="https://nap.nationalacademies.org/" target="_blank" rel="noopener noreferrer">National Academies Press</a> | NASEM | Advanced | 📘 ⬇️ | Free PDFs — e.g. *Proactive Policing*, *The Growth of Incarceration* |
-| <a href="https://www.rand.org/topics/policing.html" target="_blank" rel="noopener noreferrer">RAND — Policing research</a> | RAND Corporation | Advanced | 📘 ⬇️ | Free reports |
-| <a href="https://leb.fbi.gov/" target="_blank" rel="noopener noreferrer">FBI Law Enforcement Bulletin</a> | FBI | Professional | 🌐 | Free — professional articles written for sworn personnel |
+| [Introduction to Criminal Investigation](https://pressbooks.bccampus.ca/criminalinvestigation/) | BCcampus / JIBC | Intermediate | 📘 ⬇️ | Free (CC BY-NC) |
+| [Forensic Science Simplified](https://www.forensicsciencesimplified.org/) | NFSTC (NIJ-funded) | Foundational | 🌐 ⬇️ | Free — the "A Simplified Guide to…" series, one per discipline |
+| [NIST Forensic Science](https://www.nist.gov/forensic-science) | NIST | Professional | 🌐 ⬇️ | Free |
+| [NIST OSAC — Organization of Scientific Area Committees](https://www.nist.gov/osac) | NIST | Professional | 🌐 ⬇️ | Free — forensic discipline standards registry |
+| [Introduction to Forensic Science](https://www.coursera.org/learn/forensic-science) | Nanyang Technological University (Coursera) | Foundational | 🎓 📺 🏆 | Free to audit; paid certificate |
+| [Forensic Science](https://www.futurelearn.com/courses/forensic-science) | FutureLearn | Foundational | 🎓 📺 | Free access window; paid upgrade |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Professional Associations & Standards
+<details>
+<summary><h3>Law, Courts & Constitutional Reference</h3></summary>
 
 | Resource | Provider | Level | Format | Access |
 | :------- | :------- | :---- | :----: | :----- |
-| <a href="https://www.theiacp.org/" target="_blank" rel="noopener noreferrer">International Association of Chiefs of Police</a> | IACP | Professional | 🌐 ⬇️ | Free model policies and resource documents |
-| <a href="https://www.policeforum.org/" target="_blank" rel="noopener noreferrer">Police Executive Research Forum</a> | PERF | Professional | 📘 ⬇️ | Free reports — use of force, de-escalation, critical incidents |
-| <a href="https://www.policinginstitute.org/" target="_blank" rel="noopener noreferrer">National Policing Institute</a> | NPI | Professional | 📘 ⬇️ | Free research and practitioner guidebooks |
-| <a href="https://www.iadlest.org/" target="_blank" rel="noopener noreferrer">IADLEST</a> | IADLEST | Professional | 🌐 | Free — training standards across states |
+| [Wex Legal Dictionary & Encyclopedia](https://www.law.cornell.edu/wex) | Cornell Legal Information Institute | All | 🌐 | Free |
+| [Oyez](https://www.oyez.org/) | Cornell LII / Justia / Chicago-Kent | All | 🌐 📺 | Free — Supreme Court audio, transcripts, case summaries |
+| [CourtListener](https://www.courtlistener.com/) | Free Law Project | All | 🌐 ⬇️ | Free — opinions, dockets, bulk data |
+| [Justia](https://www.justia.com/) | Justia | All | 🌐 | Free |
+| [Justice](https://pll.harvard.edu/course/justice) | Harvard University | Intermediate | 🎓 📺 🏆 | Free to audit; paid certificate |
+| [US Government and Civics](https://www.khanacademy.org/humanities/us-government-and-civics) | Khan Academy | Foundational | 🎓 📺 | Free |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+</details>
 
-### Policy & Oversight Context
+<details>
+<summary><h3>Research, Data & Evidence Reviews</h3></summary>
+
+| Resource | Provider | Level | Format | Access |
+| :------- | :------- | :---- | :----: | :----- |
+| [National Institute of Justice](https://nij.ojp.gov/) | DOJ NIJ | Professional | 🌐 ⬇️ | Free — the research arm of the Department of Justice |
+| [NIJ — Law Enforcement topic hub](https://nij.ojp.gov/topics/law-enforcement) | DOJ NIJ | Professional | 🌐 ⬇️ | Free |
+| [Bureau of Justice Statistics](https://bjs.ojp.gov/) | DOJ BJS | Professional | 🌐 ⬇️ | Free — the official U.S. criminal justice statistics |
+| [FBI Crime Data Explorer](https://cde.ucr.cjis.gov/) | FBI UCR | All | 🌐 ⬇️ | Free — national crime and LEOKA data |
+| [NCJRS Virtual Library](https://www.ojp.gov/ncjrs/virtual-library) | DOJ OJP | Professional | 📘 ⬇️ | Free — roughly 200,000 criminal justice documents |
+| [OJP Library](https://www.ojp.gov/library) | DOJ OJP | Professional | 📘 ⬇️ | Free |
+| [CrimeSolutions](https://crimesolutions.ojp.gov/) | DOJ OJP | Professional | 🌐 | Free — rated "what works" reviews of programs and practices |
+| [Bureau of Justice Assistance](https://bja.ojp.gov/) | DOJ BJA | Professional | 🌐 ⬇️ | Free |
+| [National Academies Press](https://nap.nationalacademies.org/) | NASEM | Advanced | 📘 ⬇️ | Free PDFs — e.g. *Proactive Policing*, *The Growth of Incarceration* |
+| [RAND — Policing research](https://www.rand.org/topics/policing.html) | RAND Corporation | Advanced | 📘 ⬇️ | Free reports |
+| [FBI Law Enforcement Bulletin](https://leb.fbi.gov/) | FBI | Professional | 🌐 | Free — professional articles written for sworn personnel |
+
+</details>
+
+<details>
+<summary><h3>Professional Associations & Standards</h3></summary>
+
+| Resource | Provider | Level | Format | Access |
+| :------- | :------- | :---- | :----: | :----- |
+| [International Association of Chiefs of Police](https://www.theiacp.org/) | IACP | Professional | 🌐 ⬇️ | Free model policies and resource documents |
+| [Police Executive Research Forum](https://www.policeforum.org/) | PERF | Professional | 📘 ⬇️ | Free reports — use of force, de-escalation, critical incidents |
+| [National Policing Institute](https://www.policinginstitute.org/) | NPI | Professional | 📘 ⬇️ | Free research and practitioner guidebooks |
+| [IADLEST](https://www.iadlest.org/) | IADLEST | Professional | 🌐 | Free — training standards across states |
+
+</details>
+
+<details>
+<summary><h3>Policy & Oversight Context</h3></summary>
 
 Listed separately because these are **advocacy and journalism organisations**, not neutral reference. They are here because they publish primary data and documents that are hard to find elsewhere — read them knowing their point of view.
 
 | Resource | Provider | Type | Format | Access |
 | :------- | :------- | :--- | :----: | :----- |
-| <a href="https://www.vera.org/" target="_blank" rel="noopener noreferrer">Vera Institute of Justice</a> | Vera | Research / advocacy | 📘 ⬇️ | Free |
-| <a href="https://www.themarshallproject.org/" target="_blank" rel="noopener noreferrer">The Marshall Project</a> | The Marshall Project | Investigative journalism | 🌐 | Free |
-| <a href="https://www.prisonpolicy.org/" target="_blank" rel="noopener noreferrer">Prison Policy Initiative</a> | PPI | Research / advocacy | 📘 ⬇️ | Free |
-| <a href="https://www.sentencingproject.org/" target="_blank" rel="noopener noreferrer">The Sentencing Project</a> | TSP | Research / advocacy | 📘 ⬇️ | Free |
-| <a href="https://eji.org/" target="_blank" rel="noopener noreferrer">Equal Justice Initiative</a> | EJI | Legal / advocacy | 🌐 | Free |
-| <a href="https://innocenceproject.org/" target="_blank" rel="noopener noreferrer">Innocence Project</a> | IP | Legal / advocacy | 🌐 | Free — wrongful conviction and forensic error casework |
-| <a href="https://www.bop.gov/" target="_blank" rel="noopener noreferrer">Federal Bureau of Prisons</a> | DOJ BOP | Government | 🌐 ⬇️ | Free — policy and program statements |
+| [Vera Institute of Justice](https://www.vera.org/) | Vera | Research / advocacy | 📘 ⬇️ | Free |
+| [The Marshall Project](https://www.themarshallproject.org/) | The Marshall Project | Investigative journalism | 🌐 | Free |
+| [Prison Policy Initiative](https://www.prisonpolicy.org/) | PPI | Research / advocacy | 📘 ⬇️ | Free |
+| [The Sentencing Project](https://www.sentencingproject.org/) | TSP | Research / advocacy | 📘 ⬇️ | Free |
+| [Equal Justice Initiative](https://eji.org/) | EJI | Legal / advocacy | 🌐 | Free |
+| [Innocence Project](https://innocenceproject.org/) | IP | Legal / advocacy | 🌐 | Free — wrongful conviction and forensic error casework |
+| [Federal Bureau of Prisons](https://www.bop.gov/) | DOJ BOP | Government | 🌐 ⬇️ | Free — policy and program statements |
 
-<sup>[⬆️ Back to contents](#contents)</sup>
+---
+
+</details>
+
+</details>
 
 ---
 
 ## Crafting
 
-> 🚧 **This section is a scaffold — intentionally empty.** Entries will be imported from the Crafting Hub link collection. The headings below exist so the structure and anchor links are stable before the import: replace each `_To be imported_` row rather than restructuring the section.
+Imported from the Creating Hub: **38 topics, 730 channels and 736 reference links**, organised into 8 groups.
 
-<!--
-  ╔══════════════════════════════════════════════════════════════╗
-  ║  CRAFTING HUB IMPORT TARGET                                  ║
-  ╚══════════════════════════════════════════════════════════════╝
+Channels are listed at channel level with a one-line note on what each is good for, rather than individual videos. It lives in its own file to keep this page readable:
 
-  Paste rows using the same column shape as the rest of this list:
+### [→ Browse the Crafting list](crafting/README.md)
 
-  | <a href="URL" target="_blank" rel="noopener noreferrer">Name</a> | Provider | Level | Format | Access |
+| Group | Topics | Channels | Links |
+| :---- | -----: | -------: | ----: |
+| [Painting, Drawing & Lettering](crafting/README.md#painting-drawing--lettering) | 7 | 139 | 131 |
+| [Fiber, Thread & Textiles](crafting/README.md#fiber-thread--textiles) | 9 | 171 | 176 |
+| [Clay, Candles, Soap & Resin](crafting/README.md#clay-candles-soap--resin) | 5 | 90 | 83 |
+| [Paper Crafts](crafting/README.md#paper-crafts) | 3 | 49 | 56 |
+| [Guided & Low-Pressure Crafts](crafting/README.md#guided--low-pressure-crafts) | 5 | 89 | 80 |
+| [Models, Kits & Miniatures](crafting/README.md#models-kits--miniatures) | 3 | 83 | 83 |
+| [Workshop & Hard Crafts](crafting/README.md#workshop--hard-crafts) | 5 | 89 | 108 |
+| [Photography & General Making](crafting/README.md#photography--general-making) | 1 | 20 | 19 |
 
-  House rules for imported entries:
-    1. Free to access, no paywall on the core material.
-    2. Keep the Legend symbols consistent — see the #legend table.
-    3. Note the licence in the Access column where the source states one.
-    4. Add new sub-headings as the Hub's own categories dictate, and
-       mirror every new sub-heading into the Contents list at the top.
--->
-
-### Crafting — Courses & Tutorials
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| _To be imported from Crafting Hub_ | — | — | — | — |
-
-### Crafting — Technique References
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| _To be imported from Crafting Hub_ | — | — | — | — |
-
-### Crafting — Video Instruction
-
-| Channel / Series | Host | Focus | Format | Access |
-| :--------------- | :--- | :---- | :----: | :----- |
-| _To be imported from Crafting Hub_ | — | — | — | — |
-
-### Crafting — Patterns, Plans & Downloads
-
-| Resource | Provider | Level | Format | Access |
-| :------- | :------- | :---- | :----: | :----- |
-| _To be imported from Crafting Hub_ | — | — | — | — |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
+Retailer and shopping links from the hub are deliberately excluded, as are the ~21,700 individual video links and the subreddits. See [notes on the import](crafting/README.md#notes-on-this-import).
 
 ---
 
@@ -329,14 +320,12 @@ Useful across every section above — especially for out-of-copyright profession
 
 | Resource | Provider | Format | Access |
 | :------- | :------- | :----: | :----- |
-| <a href="https://archive.org/" target="_blank" rel="noopener noreferrer">Internet Archive</a> | Internet Archive | 📘 📺 ⬇️ | Free; some items need a free lending account 🔑 |
-| <a href="https://www.gutenberg.org/" target="_blank" rel="noopener noreferrer">Project Gutenberg</a> | Project Gutenberg | 📘 ⬇️ | Free — public domain texts |
-| <a href="https://www.hathitrust.org/" target="_blank" rel="noopener noreferrer">HathiTrust Digital Library</a> | HathiTrust | 📘 | Free full view for public domain works |
-| <a href="https://www.loc.gov/" target="_blank" rel="noopener noreferrer">Library of Congress</a> | Library of Congress | 📘 📺 ⬇️ | Free |
-| <a href="https://collection.bccampus.ca/" target="_blank" rel="noopener noreferrer">BC Open Textbook Collection</a> | BCcampus | 📘 ⬇️ | Free |
-| <a href="https://open.umn.edu/opentextbooks" target="_blank" rel="noopener noreferrer">Open Textbook Library</a> | University of Minnesota | 📘 ⬇️ | Free |
-
-<sup>[⬆️ Back to contents](#contents)</sup>
+| [Internet Archive](https://archive.org/) | Internet Archive | 📘 📺 ⬇️ | Free; some items need a free lending account 🔑 |
+| [Project Gutenberg](https://www.gutenberg.org/) | Project Gutenberg | 📘 ⬇️ | Free — public domain texts |
+| [HathiTrust Digital Library](https://www.hathitrust.org/) | HathiTrust | 📘 | Free full view for public domain works |
+| [Library of Congress](https://www.loc.gov/) | Library of Congress | 📘 📺 ⬇️ | Free |
+| [BC Open Textbook Collection](https://collection.bccampus.ca/) | BCcampus | 📘 ⬇️ | Free |
+| [Open Textbook Library](https://open.umn.edu/opentextbooks) | University of Minnesota | 📘 ⬇️ | Free |
 
 ---
 

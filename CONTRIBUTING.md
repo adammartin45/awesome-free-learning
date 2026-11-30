@@ -22,11 +22,21 @@ Advocacy organisations are allowed, but they go in a clearly labelled section an
 
 ## How to add an entry
 
-Open a pull request editing `README.md`. Match the existing row format exactly:
+Open a pull request editing `README.md` (baking, law enforcement) or `crafting/README.md`. Match the existing row format exactly.
+
+For baking and law enforcement:
 
 ```markdown
-| <a href="URL" target="_blank" rel="noopener noreferrer">Name</a> | Provider | Level | Format | Access |
+| [Name](URL) | Provider | Level | Format | Access |
 ```
+
+For crafting channels:
+
+```markdown
+| [Channel](URL) | Focus | What they are good for |
+```
+
+If a URL contains parentheses, percent-encode them as `%28` and `%29` — bare parens terminate a markdown link target early and silently break it.
 
 - **Level** — one of `Foundational`, `Beginner`, `Intermediate`, `Advanced`, `Professional`, or `All`.
 - **Format** — symbols from the Legend table in the README. Combine them where more than one applies.
@@ -41,7 +51,16 @@ Then:
 
 ## Crafting section
 
-The Crafting section is a scaffold awaiting an import from the Crafting Hub collection. Replace the `_To be imported_` placeholder rows; please don't restructure the headings, since the anchors are referenced elsewhere.
+Crafting lives in [`crafting/README.md`](crafting/README.md) rather than the root README, because it is far larger than the other sections and would otherwise bury them.
+
+It is organised in three levels: **group** (8 of them) → **topic** (38) → **channels and reference links**. Groups and topics are both collapsible `<details>` blocks. A few conventions hold there:
+
+- **Channels, not videos.** Link the channel and say in one line what it is good for. Individual video links go stale and bury the signal.
+- **No subscriber counts.** They date quickly and say little about teaching quality.
+- **No retailer or shopping links.** Amazon, Home Depot, Michaels and Hobby Lobby search URLs are not learning resources.
+- **Focus column** is the sub-area a channel is strongest in — keep it short and reuse existing values within a topic where you can, since rows sort by it.
+
+If you add a topic, add it to the Contents table at the top of that file and to the group table in the root README.
 
 ## Reporting a dead or changed link
 
